@@ -1,0 +1,15 @@
+# Core dependencies
+numpy>=1.24.0
+
+# Optional: for sending real keypresses to an external 2048 window
+pyautogui>=0.9.54
+pillow>=9.0.0          # pyautogui needs this for screenshots
+pymsgbox>=1.0.9        # bundled with pyautogui
+pytweening>=1.0.7      # bundled with pyautogui
+
+# macOS-specific support
+pyobjc-core>=9.0; sys_platform == 'darwin'
+pyobjc>=9.0; sys_platform == 'darwin'
+
+# Linux X11 support
+python-xlib>=0.33; sys_platform == 'linux'
